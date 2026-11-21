@@ -6,7 +6,7 @@
       "weekOf": "2026-11-21",
       "stake": "$7.00",
       "payout": "$143,707.48",
-      "note": "17-leg parlay (+2701136). Planning notes listed 18 picks; Paul's 'Stanford Cal o55.5' and Dalton's 'O56 Stanford Cal' were the same shared leg and only appear once on the slip (attributed to Paul here since his number matches the bet exactly -- flag if that's wrong). Slip odds differ from planning notes on: Ohio State (-3 noted vs -4.5 bet), Wake Forest (-20.5 asked for, alt -18.5 bet per Mark's own cap of 'don't go over 21'), Wisconsin (-5.5 noted vs -4.5 bet), Texas Tech (-3.5 noted vs -5.5 bet), BYU (-5.5 noted vs -4.5 bet) -- used the actual bet-slip numbers throughout.",
+      "note": "17-leg parlay (+2701136). Planning notes listed 18 picks; Paul's 'Stanford Cal o55.5' and Dalton's 'O56 Stanford Cal' were the same shared leg, placed once on the real slip (one stake, one payout) -- but by Dalton's request both get full credit for it in their individual stats, so it's recorded twice (l8 for Paul, l18 for Dalton), neither excludeFromStats. This is the one intentional exception to 'one leg = one bet' in this tracker; team/leg-count reports will show 18 legs for a 17-leg slip because of it. Slip odds differ from planning notes on: Ohio State (-3 noted vs -4.5 bet), Wake Forest (-20.5 asked for, alt -18.5 bet per Mark's own cap of 'don't go over 21'), Wisconsin (-5.5 noted vs -4.5 bet), Texas Tech (-3.5 noted vs -5.5 bet), BYU (-5.5 noted vs -4.5 bet) -- used the actual bet-slip numbers throughout.",
       "legs": [
         {
           "id": "l1",
@@ -192,6 +192,17 @@
           "type": "spread",
           "line": -48.5,
           "odds": -112,
+          "date": "2026-11-21"
+        },
+        {
+          "id": "l18",
+          "league": "college-football",
+          "by": "Dalton",
+          "team": "Stanford",
+          "opponent": "California",
+          "type": "total_over",
+          "line": 55.5,
+          "odds": -110,
           "date": "2026-11-21"
         }
       ]
