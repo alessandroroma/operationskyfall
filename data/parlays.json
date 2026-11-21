@@ -1,6 +1,202 @@
 {
   "weeks": [
     {
+      "id": "2026-w10",
+      "label": "Week 10",
+      "weekOf": "2026-11-21",
+      "stake": "$7.00",
+      "payout": "$143,707.48",
+      "note": "17-leg parlay (+2701136). Planning notes listed 18 picks; Paul's 'Stanford Cal o55.5' and Dalton's 'O56 Stanford Cal' were the same shared leg and only appear once on the slip (attributed to Paul here since his number matches the bet exactly -- flag if that's wrong). Slip odds differ from planning notes on: Ohio State (-3 noted vs -4.5 bet), Wake Forest (-20.5 asked for, alt -18.5 bet per Mark's own cap of 'don't go over 21'), Wisconsin (-5.5 noted vs -4.5 bet), Texas Tech (-3.5 noted vs -5.5 bet), BYU (-5.5 noted vs -4.5 bet) -- used the actual bet-slip numbers throughout.",
+      "legs": [
+        {
+          "id": "l1",
+          "league": "college-football",
+          "by": "Roma",
+          "team": "Ohio State",
+          "opponent": "Nebraska",
+          "type": "spread",
+          "line": -4.5,
+          "odds": -115,
+          "date": "2026-11-21"
+        },
+        {
+          "id": "l2",
+          "league": "college-football",
+          "by": "Roma",
+          "team": "LSU",
+          "opponent": "Tennessee",
+          "type": "other",
+          "odds": -155,
+          "date": "2026-11-21",
+          "note": "Sam Leavitt Over 0.5 Interceptions"
+        },
+        {
+          "id": "l3",
+          "league": "college-football",
+          "by": "Roma",
+          "team": "Hawai'i",
+          "opponent": "Nevada",
+          "type": "total_under",
+          "line": 40.5,
+          "odds": -109,
+          "date": "2026-11-21"
+        },
+        {
+          "id": "l4",
+          "league": "college-football",
+          "by": "Paul",
+          "team": "Utah",
+          "opponent": "TCU",
+          "type": "spread",
+          "line": -8.5,
+          "odds": -110,
+          "date": "2026-11-21"
+        },
+        {
+          "id": "l5",
+          "league": "college-football",
+          "by": "Mark",
+          "team": "Wake Forest",
+          "opponent": "Georgia Tech",
+          "type": "spread",
+          "line": -18.5,
+          "odds": -170,
+          "date": "2026-11-21"
+        },
+        {
+          "id": "l6",
+          "league": "college-football",
+          "by": "Mark",
+          "team": "Arkansas",
+          "opponent": "Texas",
+          "type": "spread",
+          "line": 18.5,
+          "odds": -109,
+          "date": "2026-11-21"
+        },
+        {
+          "id": "l7",
+          "league": "college-football",
+          "by": "Mark",
+          "team": "Louisville",
+          "opponent": "Pittsburgh",
+          "type": "spread",
+          "line": -12.5,
+          "odds": -110,
+          "date": "2026-11-21"
+        },
+        {
+          "id": "l8",
+          "league": "college-football",
+          "by": "Paul",
+          "team": "Stanford",
+          "opponent": "California",
+          "type": "total_over",
+          "line": 55.5,
+          "odds": -110,
+          "date": "2026-11-21"
+        },
+        {
+          "id": "l9",
+          "league": "college-football",
+          "by": "Dalton",
+          "team": "Memphis",
+          "opponent": "Navy",
+          "type": "total_under",
+          "line": 67.5,
+          "odds": -115,
+          "date": "2026-11-21"
+        },
+        {
+          "id": "l10",
+          "league": "college-football",
+          "by": "Dalton",
+          "team": "Arizona",
+          "opponent": "Kansas State",
+          "type": "team_total_over",
+          "line": 30.5,
+          "odds": -155,
+          "date": "2026-11-21"
+        },
+        {
+          "id": "l11",
+          "league": "college-football",
+          "by": "Vuke",
+          "team": "North Carolina",
+          "opponent": "Virginia",
+          "type": "moneyline",
+          "odds": -116,
+          "date": "2026-11-21"
+        },
+        {
+          "id": "l12",
+          "league": "college-football",
+          "by": "Vuke",
+          "team": "Wisconsin",
+          "opponent": "Purdue",
+          "type": "spread",
+          "line": -4.5,
+          "odds": -115,
+          "date": "2026-11-21"
+        },
+        {
+          "id": "l13",
+          "league": "college-football",
+          "by": "Luke",
+          "team": "Texas Tech",
+          "opponent": "Baylor",
+          "type": "spread",
+          "line": -5.5,
+          "odds": -108,
+          "date": "2026-11-21"
+        },
+        {
+          "id": "l14",
+          "league": "college-football",
+          "by": "Matt",
+          "team": "Oklahoma State",
+          "opponent": "Arizona State",
+          "type": "spread",
+          "line": -2.5,
+          "odds": -113,
+          "date": "2026-11-21"
+        },
+        {
+          "id": "l15",
+          "league": "college-football",
+          "by": "Matt",
+          "team": "BYU",
+          "opponent": "Kansas",
+          "type": "spread",
+          "line": -4.5,
+          "odds": -115,
+          "date": "2026-11-21"
+        },
+        {
+          "id": "l16",
+          "league": "college-football",
+          "by": "Matt",
+          "team": "Indiana",
+          "opponent": "Washington",
+          "type": "spread",
+          "line": -6.5,
+          "odds": -175,
+          "date": "2026-11-21"
+        },
+        {
+          "id": "l17",
+          "league": "college-football",
+          "by": "Jacob",
+          "team": "Alabama",
+          "opponent": "Chattanooga",
+          "type": "spread",
+          "line": -48.5,
+          "odds": -112,
+          "date": "2026-11-21"
+        }
+      ]
+    },
+    {
       "id": "2026-w9",
       "label": "Week 9",
       "weekOf": "2026-11-14",
@@ -666,7 +862,7 @@
           "date": "2026-11-08",
           "excludeFromStats": true,
           "venue": {
-            "name": "Santiago Bernabéu",
+            "name": "Santiago Bernab\u00e9u",
             "grass": true,
             "neutralSite": true,
             "conferenceGame": false
@@ -888,7 +1084,7 @@
           "odds": 105,
           "date": "2026-11-08",
           "venue": {
-            "name": "Santiago Bernabéu",
+            "name": "Santiago Bernab\u00e9u",
             "grass": true,
             "neutralSite": true,
             "conferenceGame": false
@@ -1975,7 +2171,7 @@
           "type": "other",
           "date": "2026-10-04",
           "result": "miss",
-          "note": "Amon-Ra St. Brown anytime TD scorer (SGP leg) – did not score",
+          "note": "Amon-Ra St. Brown anytime TD scorer (SGP leg) \u2013 did not score",
           "venue": {
             "name": "Bank of America Stadium",
             "grass": false,
@@ -2262,7 +2458,7 @@
           "opponent": "Iowa",
           "type": "other",
           "date": "2026-09-26",
-          "note": "Bryce Underwood anytime TD (SGP leg) – did not score",
+          "note": "Bryce Underwood anytime TD (SGP leg) \u2013 did not score",
           "result": "miss",
           "venue": {
             "name": "Michigan Stadium",
