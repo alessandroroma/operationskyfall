@@ -28,7 +28,8 @@
           "odds": -175,
           "date": "2026-11-26",
           "group": "sgp1",
-          "note": "Cooper DeJean 5+ Tackles and Assists"
+          "note": "Cooper DeJean 5+ Tackles and Assists",
+          "result": "push"
         },
         {
           "id": "l2",
@@ -128,7 +129,8 @@
           "line": 20,
           "odds": 172,
           "date": "2026-11-26",
-          "note": "Trey McKenney Over 20 Points"
+          "note": "Trey McKenney Over 20 Points",
+          "result": "miss"
         },
         {
           "id": "l10",
