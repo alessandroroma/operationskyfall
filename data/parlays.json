@@ -16,7 +16,7 @@
           "odds": 2200
         }
       },
-      "note": "11-leg bet365 slip (+2943.96 on $6), built from two SGPs (PHI/DAL at +190, KC/BUF at +2200) plus three standalone college hoops legs. Per-leg prices came from a second book (Odawa) shown alongside the bet365 slip, since bet365's summary view doesn't list odds for legs inside an SGP. Dalton's planned 'Michigan ML' was not placed -- only 11 of his group's 12 planned picks made the real slip. This is the tracker's first college basketball week (St. John's/Louisville, Michigan State/Arkansas, Michigan/Miami); js/espn.js was extended to route by sport (football vs basketball), not just league, since ESPN namespaces its API that way and the old hardcoded football-only base URL would have 404'd on every hoops leg.",
+      "note": "11-leg bet365 slip (+2943.96 on $6), built from two SGPs (PHI/DAL at +190, KC/BUF at +2200) plus three standalone college hoops legs. Per-leg prices came from a second book (Odawa) shown alongside the bet365 slip, since bet365's summary view doesn't list odds for legs inside an SGP. Dalton's planned 'Michigan ML' is a separate Saturday 11/28 football pick (not part of this Thursday slip) and will be tracked with that week instead. This is the tracker's first college basketball week (St. John's/Louisville, Michigan State/Arkansas, Michigan/Miami); js/espn.js was extended to route by sport (football vs basketball), not just league, since ESPN namespaces its API that way and the old hardcoded football-only base URL would have 404'd on every hoops leg.",
       "legs": [
         {
           "id": "l1",
