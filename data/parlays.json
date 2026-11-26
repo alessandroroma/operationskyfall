@@ -1,6 +1,159 @@
 {
   "weeks": [
     {
+      "id": "2026-w11",
+      "label": "Week 11 (Turkey Day Special)",
+      "weekOf": "2026-11-26",
+      "stake": "$6.00",
+      "payout": "$2,943.96",
+      "groups": {
+        "sgp1": {
+          "label": "Same-game parlay",
+          "odds": 190
+        },
+        "sgp2": {
+          "label": "Same-game parlay",
+          "odds": 2200
+        }
+      },
+      "note": "11-leg bet365 slip (+2943.96 on $6), built from two SGPs (PHI/DAL at +190, KC/BUF at +2200) plus three standalone college hoops legs. Per-leg prices came from a second book (Odawa) shown alongside the bet365 slip, since bet365's summary view doesn't list odds for legs inside an SGP. Dalton's planned 'Michigan ML' was not placed -- only 11 of his group's 12 planned picks made the real slip. This is the tracker's first college basketball week (St. John's/Louisville, Michigan State/Arkansas, Michigan/Miami); js/espn.js was extended to route by sport (football vs basketball), not just league, since ESPN namespaces its API that way and the old hardcoded football-only base URL would have 404'd on every hoops leg.",
+      "legs": [
+        {
+          "id": "l1",
+          "league": "nfl",
+          "by": "Roma",
+          "team": "Philadelphia Eagles",
+          "opponent": "Dallas Cowboys",
+          "type": "other",
+          "odds": -175,
+          "date": "2026-11-26",
+          "group": "sgp1",
+          "note": "Cooper DeJean 5+ Tackles and Assists"
+        },
+        {
+          "id": "l2",
+          "league": "nfl",
+          "by": "Dalton",
+          "team": "Dallas Cowboys",
+          "opponent": "Philadelphia Eagles",
+          "type": "other",
+          "line": 32.5,
+          "odds": -115,
+          "date": "2026-11-26",
+          "group": "sgp1",
+          "note": "Joe Milton Over 32.5 Rush Yards"
+        },
+        {
+          "id": "l3",
+          "league": "nfl",
+          "by": "Paul",
+          "team": "Buffalo Bills",
+          "opponent": "Kansas City Chiefs",
+          "type": "spread",
+          "line": -2.5,
+          "odds": -126,
+          "date": "2026-11-26",
+          "group": "sgp2"
+        },
+        {
+          "id": "l4",
+          "league": "nfl",
+          "by": "Mark",
+          "team": "Kansas City Chiefs",
+          "opponent": "Buffalo Bills",
+          "type": "other",
+          "line": 80,
+          "odds": -130,
+          "date": "2026-11-26",
+          "group": "sgp2",
+          "note": "Emmett Johnson Over 80 Rush Yards"
+        },
+        {
+          "id": "l5",
+          "league": "nfl",
+          "by": "Matt",
+          "team": "Kansas City Chiefs",
+          "opponent": "Buffalo Bills",
+          "type": "other",
+          "line": 40,
+          "odds": -115,
+          "date": "2026-11-26",
+          "group": "sgp2",
+          "note": "Travis Kelce 40+ Rec Yards"
+        },
+        {
+          "id": "l6",
+          "league": "nfl",
+          "by": "Matt",
+          "team": "Buffalo Bills",
+          "opponent": "Kansas City Chiefs",
+          "type": "other",
+          "line": 80,
+          "odds": -165,
+          "date": "2026-11-26",
+          "group": "sgp2",
+          "note": "James Cook 80+ Rush Yards"
+        },
+        {
+          "id": "l7",
+          "league": "nfl",
+          "by": "Matt",
+          "team": "Kansas City Chiefs",
+          "opponent": "Buffalo Bills",
+          "type": "total_over",
+          "line": 45.5,
+          "odds": -110,
+          "date": "2026-11-26",
+          "group": "sgp2"
+        },
+        {
+          "id": "l8",
+          "league": "nfl",
+          "by": "Luke",
+          "team": "Buffalo Bills",
+          "opponent": "Kansas City Chiefs",
+          "type": "other",
+          "odds": -120,
+          "date": "2026-11-26",
+          "group": "sgp2",
+          "note": "Josh Allen Anytime TD Scorer"
+        },
+        {
+          "id": "l9",
+          "league": "mens-college-basketball",
+          "by": "Dalton",
+          "team": "Michigan",
+          "opponent": "Miami",
+          "type": "other",
+          "line": 20,
+          "odds": 172,
+          "date": "2026-11-26",
+          "note": "Trey McKenney Over 20 Points"
+        },
+        {
+          "id": "l10",
+          "league": "mens-college-basketball",
+          "by": "Dalton",
+          "team": "St. John's",
+          "opponent": "Louisville",
+          "type": "spread",
+          "line": -1.5,
+          "odds": -113,
+          "date": "2026-11-26"
+        },
+        {
+          "id": "l11",
+          "league": "mens-college-basketball",
+          "by": "Luke",
+          "team": "Michigan State",
+          "opponent": "Arkansas",
+          "type": "moneyline",
+          "odds": -230,
+          "date": "2026-11-26"
+        }
+      ]
+    },
+    {
       "id": "2026-w10",
       "label": "Week 10",
       "weekOf": "2026-11-21",

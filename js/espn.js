@@ -1,7 +1,14 @@
 const q = new URL(import.meta.url).search;
 const { findGame } = await import(`./match.js${q}`);
 
-const BASE = "https://site.api.espn.com/apis/site/v2/sports/football";
+// ESPN's site API is namespaced by sport, then league, e.g. .../sports/football/nfl/scoreboard.
+// Leg "league" values are the league segment; this map picks the sport segment above it.
+const SPORT_OF_LEAGUE = {
+  "college-football": "football",
+  nfl: "football",
+  "mens-college-basketball": "basketball",
+};
+const API = "https://site.api.espn.com/apis/site/v2/sports";
 const cache = new Map();
 
 export function ymd(dateStr) {
@@ -14,9 +21,14 @@ export function shiftDate(dateStr, days) {
   return dt.toISOString().slice(0, 10);
 }
 
+function base(league) {
+  const sport = SPORT_OF_LEAGUE[league] ?? "football";
+  return `${API}/${sport}`;
+}
+
 function url(league, dateStr) {
   const extra = league === "college-football" ? "&groups=80&limit=400" : "&limit=100";
-  return `${BASE}/${league}/scoreboard?dates=${ymd(dateStr)}${extra}`;
+  return `${base(league)}/${league}/scoreboard?dates=${ymd(dateStr)}${extra}`;
 }
 
 export async function fetchScoreboard(league, dateStr, { fresh = false, fetchImpl = fetch } = {}) {
@@ -41,7 +53,7 @@ export async function fetchScoreboard(league, dateStr, { fresh = false, fetchImp
 export async function fetchSummary(league, eventId, { fresh = false, fetchImpl = fetch } = {}) {
   const key = `summary:${league}:${eventId}`;
   if (!fresh && cache.has(key)) return cache.get(key);
-  const p = fetchImpl(`${BASE}/${league}/summary?event=${eventId}`).then(async (r) => {
+  const p = fetchImpl(`${base(league)}/${league}/summary?event=${eventId}`).then(async (r) => {
     if (!r.ok) throw new Error(`ESPN ${r.status} for ${key}`);
     return r.json();
   });
