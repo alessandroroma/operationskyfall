@@ -1,6 +1,114 @@
 {
   "weeks": [
     {
+      "id": "2026-w12",
+      "label": "Week 12",
+      "weekOf": "2026-11-28",
+      "stake": "$10.00",
+      "payout": "$6,867.63",
+      "note": "9-leg bet365 parlay, $10 bonus bet (not real cash risked), +6867.63 payout. Late placement caused line movement vs the Friday planning notes: Ole Miss moved from -17.5 to -13.5 (Dalton), the West Virginia/Utah total moved from o65.5 to Over 64.5 (Dalton), and Mark's planned Louisville ML was placed as Louisville -2.5 spread instead. Mark's planned Toledo ML was never placed -- missed the window. Used the actual bet-slip numbers throughout.",
+      "legs": [
+        {
+          "id": "l1",
+          "league": "college-football",
+          "by": "Dalton",
+          "team": "Ole Miss",
+          "opponent": "Mississippi State",
+          "type": "spread",
+          "line": -13.5,
+          "odds": -102,
+          "date": "2026-11-27"
+        },
+        {
+          "id": "l2",
+          "league": "nfl",
+          "by": "Matt",
+          "team": "Denver Broncos",
+          "opponent": "Pittsburgh Steelers",
+          "type": "spread",
+          "line": -4.5,
+          "odds": -115,
+          "date": "2026-11-27"
+        },
+        {
+          "id": "l3",
+          "league": "college-football",
+          "by": "Jacob",
+          "team": "Florida",
+          "opponent": "Florida State",
+          "type": "total_over",
+          "line": 54.5,
+          "odds": -110,
+          "date": "2026-11-27"
+        },
+        {
+          "id": "l4",
+          "league": "college-football",
+          "by": "Dalton",
+          "team": "Air Force",
+          "opponent": "New Mexico",
+          "type": "total_under",
+          "line": 42.5,
+          "odds": -108,
+          "date": "2026-11-27"
+        },
+        {
+          "id": "l5",
+          "league": "college-football",
+          "by": "Roma",
+          "team": "Minnesota",
+          "opponent": "Wisconsin",
+          "type": "spread",
+          "line": 9.5,
+          "odds": -115,
+          "date": "2026-11-27"
+        },
+        {
+          "id": "l6",
+          "league": "college-football",
+          "by": "Roma",
+          "team": "Texas A&M",
+          "opponent": "Texas",
+          "type": "spread",
+          "line": 11.5,
+          "odds": -114,
+          "date": "2026-11-27"
+        },
+        {
+          "id": "l7",
+          "league": "college-football",
+          "by": "Dalton",
+          "team": "West Virginia",
+          "opponent": "Utah",
+          "type": "total_over",
+          "line": 64.5,
+          "odds": -115,
+          "date": "2026-11-27"
+        },
+        {
+          "id": "l8",
+          "league": "college-football",
+          "by": "Mark",
+          "team": "Louisville",
+          "opponent": "Kentucky",
+          "type": "spread",
+          "line": -2.5,
+          "odds": -120,
+          "date": "2026-11-28"
+        },
+        {
+          "id": "l9",
+          "league": "college-football",
+          "by": "Dalton",
+          "team": "Michigan",
+          "opponent": "Ohio State",
+          "type": "moneyline",
+          "odds": 320,
+          "date": "2026-11-28"
+        }
+      ]
+    },
+    {
       "id": "2026-w11",
       "label": "Week 11 (Turkey Day Special)",
       "weekOf": "2026-11-26",
