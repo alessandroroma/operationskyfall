@@ -1,6 +1,187 @@
 {
   "weeks": [
     {
+      "id": "2026-w13",
+      "label": "Week 13",
+      "weekOf": "2026-11-28",
+      "stake": "$7.00",
+      "payout": "$126,897.17",
+      "groups": {
+        "sgp1": {
+          "label": "Same-game parlay",
+          "odds": 200
+        }
+      },
+      "note": "12-slot bet365 parlay (+126897.17 on $7). The SMU @ Stanford same-game parlay (Over 60.5 + SMU -6.5, +200 combined) doesn't show per-leg odds in bet365's summary view, same issue as Week 11's SGPs -- per-leg prices (SMU -6.5 at -135, Over 60.5 at -108) came from a second book (Fanatics). Michigan ML is shared by Paul, Dalton, and Matt -- all three listed it independently in planning notes for one real slip leg, so per Mittens' Week 10 precedent (Stanford/Cal) it's recorded three times, once per person, none excludeFromStats. Oklahoma State's line moved from the planned -5 to -5.5 by placement time. 'Vuke' and 'Matthew' are the same person (nickname vs. first name) -- used 'Vuke' for consistency with past weeks.",
+      "legs": [
+        {
+          "id": "l1",
+          "league": "college-football",
+          "by": "Dalton",
+          "team": "SMU",
+          "opponent": "Stanford",
+          "type": "total_over",
+          "line": 60.5,
+          "odds": -108,
+          "date": "2026-11-28",
+          "group": "sgp1"
+        },
+        {
+          "id": "l2",
+          "league": "college-football",
+          "by": "Mark",
+          "team": "SMU",
+          "opponent": "Stanford",
+          "type": "spread",
+          "line": -6.5,
+          "odds": -135,
+          "date": "2026-11-28",
+          "group": "sgp1"
+        },
+        {
+          "id": "l3",
+          "league": "college-football",
+          "by": "Mark",
+          "team": "Louisville",
+          "opponent": "Kentucky",
+          "type": "spread",
+          "line": -2.5,
+          "odds": -122,
+          "date": "2026-11-28"
+        },
+        {
+          "id": "l4",
+          "league": "college-football",
+          "by": "Mark",
+          "team": "Notre Dame",
+          "opponent": "Syracuse",
+          "type": "other",
+          "line": 77.5,
+          "odds": -112,
+          "date": "2026-11-28",
+          "note": "Jonaz Walton Over 77.5 Rushing Yards"
+        },
+        {
+          "id": "l5",
+          "league": "college-football",
+          "by": "Paul",
+          "team": "Michigan",
+          "opponent": "Ohio State",
+          "type": "moneyline",
+          "odds": 320,
+          "date": "2026-11-28"
+        },
+        {
+          "id": "l6",
+          "league": "college-football",
+          "by": "Dalton",
+          "team": "Michigan",
+          "opponent": "Ohio State",
+          "type": "moneyline",
+          "odds": 320,
+          "date": "2026-11-28"
+        },
+        {
+          "id": "l7",
+          "league": "college-football",
+          "by": "Matt",
+          "team": "Michigan",
+          "opponent": "Ohio State",
+          "type": "moneyline",
+          "odds": 320,
+          "date": "2026-11-28"
+        },
+        {
+          "id": "l8",
+          "league": "college-football",
+          "by": "Roma",
+          "team": "Northwestern",
+          "opponent": "Illinois",
+          "type": "spread",
+          "line": -5.5,
+          "odds": -110,
+          "date": "2026-11-28"
+        },
+        {
+          "id": "l9",
+          "league": "college-football",
+          "by": "Paul",
+          "team": "Wake Forest",
+          "opponent": "Duke",
+          "type": "spread",
+          "line": -13.5,
+          "odds": -130,
+          "date": "2026-11-28"
+        },
+        {
+          "id": "l10",
+          "league": "college-football",
+          "by": "Roma",
+          "team": "UAB",
+          "opponent": "North Texas",
+          "type": "total_over",
+          "line": 44.5,
+          "odds": -114,
+          "date": "2026-11-28"
+        },
+        {
+          "id": "l11",
+          "league": "college-football",
+          "by": "Matt",
+          "team": "Oklahoma State",
+          "opponent": "Kansas",
+          "type": "spread",
+          "line": -5.5,
+          "odds": -115,
+          "date": "2026-11-28"
+        },
+        {
+          "id": "l12",
+          "league": "college-football",
+          "by": "Jacob",
+          "team": "Purdue",
+          "opponent": "Indiana",
+          "type": "other",
+          "odds": 430,
+          "date": "2026-11-28",
+          "note": "Ryan Browne Anytime Touchdown Scorer"
+        },
+        {
+          "id": "l13",
+          "league": "college-football",
+          "by": "Vuke",
+          "team": "Auburn",
+          "opponent": "Alabama",
+          "type": "spread",
+          "line": 14.5,
+          "odds": -116,
+          "date": "2026-11-28"
+        },
+        {
+          "id": "l14",
+          "league": "college-football",
+          "by": "Vuke",
+          "team": "Pittsburgh",
+          "opponent": "California",
+          "type": "spread",
+          "line": -9.5,
+          "odds": -110,
+          "date": "2026-11-28"
+        },
+        {
+          "id": "l15",
+          "league": "college-football",
+          "by": "Dalton",
+          "team": "Oregon State",
+          "opponent": "Fresno State",
+          "type": "total_over",
+          "line": 58.5,
+          "odds": -115,
+          "date": "2026-11-28"
+        }
+      ]
+    },
+    {
       "id": "2026-w12",
       "label": "Week 12",
       "weekOf": "2026-11-28",
