@@ -669,7 +669,7 @@ async function main() {
     const res = await fetch("data/parlays.json", { cache: "no-store" });
     if (!res.ok) throw new Error(`parlays.json ${res.status}`);
     data = await res.json();
-    data.weeks.sort((a, b) => (a.weekOf < b.weekOf ? 1 : -1)); // newest first
+    data.weeks.sort((a, b) => (a.weekOf !== b.weekOf ? (a.weekOf < b.weekOf ? 1 : -1) : (a.id < b.id ? 1 : -1))); // newest first, tie-broken by id
   } catch (e) {
     $("current").innerHTML = `<p class="error">Could not load data/parlays.json: ${esc(e.message)}</p>`;
     return;
