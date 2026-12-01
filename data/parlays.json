@@ -959,7 +959,7 @@
     },
     {
       "id": "2026-w9-5",
-      "label": "Week 9.5",
+      "label": "Week 9 Reload",
       "weekOf": "2026-11-14",
       "stake": "$7.00",
       "payout": "$29,072.14",
@@ -1254,7 +1254,7 @@
     },
     {
       "id": "2026-w8-5",
-      "label": "Week 8.5",
+      "label": "Week 8 Reload",
       "weekOf": "2026-11-08",
       "stake": "$7.00",
       "payout": "$17,326.00",
@@ -1711,7 +1711,7 @@
     },
     {
       "id": "2026-w5-5",
-      "label": "Week 5.5",
+      "label": "Week 5 Reload",
       "weekOf": "2026-10-17",
       "stake": "$7.00",
       "payout": "$16,305.78",
@@ -2378,7 +2378,7 @@
     },
     {
       "id": "2026-w4-5",
-      "label": "Week 4.5",
+      "label": "Week 4 Reload",
       "weekOf": "2026-10-09",
       "stake": "$7.00",
       "payout": "$7,079.97",
@@ -3198,7 +3198,7 @@
     },
     {
       "id": "2026-w2-5",
-      "label": "Week 2.5",
+      "label": "Week 2 Reload",
       "weekOf": "2026-09-26",
       "stake": "$6",
       "payout": "$4,333.35 (incl. $1,476.19 parlay boost)",

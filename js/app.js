@@ -198,7 +198,7 @@ function leagueTableHtml(rows) {
   return `<h3 class="bd">Win-loss by league</h3><div class="table-wrap"><table class="bd">
     <thead><tr><th>Who</th><th class="num">NFL</th><th class="num">CFB</th></tr></thead>
     <tbody>${body}${foot}</tbody>
-  </table></div><p class="muted">Records cover settled legs only, split by league. Pushes, open legs, and legs with no attributed bettor (Week 2.5) are excluded. The All row combines everyone.</p>`;
+  </table></div><p class="muted">Records cover settled legs only, split by league. Pushes, open legs, and legs with no attributed bettor (Week 2 Reload) are excluded. The All row combines everyone.</p>`;
 }
 
 function teamReportHtml(rows) {
