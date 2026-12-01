@@ -59,7 +59,8 @@
           "line": 77.5,
           "odds": -112,
           "date": "2026-11-28",
-          "note": "Jonaz Walton Over 77.5 Rushing Yards"
+          "note": "Jonaz Walton Over 77.5 Rushing Yards -- Walton finished with 35 yards on 6 carries (Notre Dame led 42-10 by the 3rd quarter and pulled him early), well short of the line",
+          "result": "miss"
         },
         {
           "id": "l5",
@@ -144,7 +145,8 @@
           "type": "other",
           "odds": 430,
           "date": "2026-11-28",
-          "note": "Ryan Browne Anytime Touchdown Scorer"
+          "note": "Ryan Browne Anytime Touchdown Scorer -- Purdue's only two TDs in the 41-14 loss went to backup QB Evans Chuba (2-yard rush) and Tra'Mar Harris (23-yard catch off Chuba); Browne didn't score",
+          "result": "miss"
         },
         {
           "id": "l13",
@@ -331,7 +333,8 @@
           "odds": -115,
           "date": "2026-11-26",
           "group": "sgp1",
-          "note": "Joe Milton Over 32.5 Rush Yards"
+          "note": "Joe Milton Over 32.5 Rush Yards -- 15 yards on 3 carries in the Thanksgiving win over Dallas, well short",
+          "result": "miss"
         },
         {
           "id": "l3",
@@ -356,7 +359,8 @@
           "odds": -130,
           "date": "2026-11-26",
           "group": "sgp2",
-          "note": "Emmett Johnson Over 80 Rush Yards"
+          "note": "Emmett Johnson Over 80 Rush Yards -- 17 carries for 72 yards and a TD, just short of the line",
+          "result": "miss"
         },
         {
           "id": "l5",
@@ -369,7 +373,8 @@
           "odds": -115,
           "date": "2026-11-26",
           "group": "sgp2",
-          "note": "Travis Kelce 40+ Rec Yards"
+          "note": "Travis Kelce 40+ Rec Yards -- cleared easily, had 55+ yards on the Chiefs' field-goal drive alone",
+          "result": "hit"
         },
         {
           "id": "l6",
@@ -382,7 +387,8 @@
           "odds": -165,
           "date": "2026-11-26",
           "group": "sgp2",
-          "note": "James Cook 80+ Rush Yards"
+          "note": "James Cook 80+ Rush Yards -- 32 carries for 117 yards and the Bills' only TD",
+          "result": "hit"
         },
         {
           "id": "l7",
@@ -406,7 +412,8 @@
           "odds": -120,
           "date": "2026-11-26",
           "group": "sgp2",
-          "note": "Josh Allen Anytime TD Scorer"
+          "note": "Josh Allen Anytime TD Scorer -- rough weather game, 2 INTs thrown, James Cook scored the Bills' only TD; Allen didn't find the end zone",
+          "result": "miss"
         },
         {
           "id": "l9",
@@ -472,7 +479,8 @@
           "type": "other",
           "odds": -155,
           "date": "2026-11-21",
-          "note": "Sam Leavitt Over 0.5 Interceptions"
+          "note": "Sam Leavitt Over 0.5 Interceptions -- went clean against Tennessee, season INT total held at 12",
+          "result": "miss"
         },
         {
           "id": "l3",
@@ -1189,7 +1197,8 @@
           "team": "Detroit Lions",
           "opponent": "New England Patriots",
           "type": "other",
-          "note": "Amon-Ra St. Brown 9+ receptions",
+          "note": "Amon-Ra St. Brown 9+ receptions -- only 4 catches (for 98 yards, 2 TDs) in the Munich win, well short on volume",
+          "result": "miss",
           "odds": 160,
           "date": "2026-11-15",
           "venue": {
