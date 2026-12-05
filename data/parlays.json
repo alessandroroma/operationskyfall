@@ -1,6 +1,115 @@
 {
   "weeks": [
     {
+      "id": "2026-w14",
+      "label": "Week 12",
+      "weekOf": "2026-12-05",
+      "stake": "$7.00",
+      "payout": "$1,161.79",
+      "groups": {
+        "sgp1": {
+          "label": "Same-game parlay",
+          "odds": 155
+        }
+      },
+      "note": "Conference championship weekend group project -- no per-person attribution, legs carry no 'by' and don't count toward individual stats. San Diego State @ Boise State SGP (Madsen 225+ pass yards + Over 55.5) split into its two legs with real per-leg odds from Mittens' screenshots, not estimated.",
+      "legs": [
+        {
+          "id": "l1",
+          "league": "college-football",
+          "team": "Indiana",
+          "opponent": "UCLA",
+          "type": "spread",
+          "line": -10,
+          "odds": -178,
+          "date": "2026-12-05"
+        },
+        {
+          "id": "l2",
+          "league": "college-football",
+          "team": "Utah",
+          "opponent": "Texas Tech",
+          "type": "spread",
+          "line": -1.5,
+          "odds": -109,
+          "date": "2026-12-04"
+        },
+        {
+          "id": "l3",
+          "league": "college-football",
+          "team": "North Dakota State",
+          "opponent": "New Mexico",
+          "type": "spread",
+          "line": 9.5,
+          "odds": -113,
+          "date": "2026-12-04"
+        },
+        {
+          "id": "l4",
+          "league": "college-football",
+          "team": "Wake Forest",
+          "opponent": "Miami",
+          "type": "total_over",
+          "line": 57.5,
+          "odds": -104,
+          "date": "2026-12-05"
+        },
+        {
+          "id": "l5",
+          "league": "college-football",
+          "team": "North Texas",
+          "opponent": "UTSA",
+          "type": "total_over",
+          "line": 57.5,
+          "odds": -110,
+          "date": "2026-12-05"
+        },
+        {
+          "id": "l6",
+          "league": "college-football",
+          "team": "Georgia",
+          "opponent": "Texas",
+          "type": "spread",
+          "line": -7.5,
+          "odds": -118,
+          "date": "2026-12-05"
+        },
+        {
+          "id": "l7",
+          "league": "college-football",
+          "team": "Boise State",
+          "opponent": "San Diego State",
+          "type": "other",
+          "line": 225,
+          "odds": -150,
+          "date": "2026-12-04",
+          "group": "sgp1",
+          "note": "Maddux Madsen Over 225 Passing Yards"
+        },
+        {
+          "id": "l8",
+          "league": "college-football",
+          "team": "Boise State",
+          "opponent": "San Diego State",
+          "type": "total_over",
+          "line": 55.5,
+          "odds": -115,
+          "date": "2026-12-04",
+          "group": "sgp1"
+        },
+        {
+          "id": "l9",
+          "league": "college-football",
+          "team": "Toledo",
+          "opponent": "Buffalo",
+          "type": "spread",
+          "line": -6.5,
+          "odds": -150,
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
       "id": "2026-w13",
       "label": "Week 11 (Turkey Week Saturday CFB)",
       "weekOf": "2026-11-28",
